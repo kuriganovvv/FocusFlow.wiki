@@ -105,7 +105,7 @@ git log -p                  # с изменениями в коде
 # 1. Вернуть ОДИН файл к исходному состоянию
 git checkout -- TaskService.java
 # 2. Новый способ (Git 2.23+)
-git restore UserService.java
+git restore TaskService.java
 # 3. Вернуть ВСЕ неподготовленные изменения (ОПАСНО!)
 git checkout -- .
 # или
