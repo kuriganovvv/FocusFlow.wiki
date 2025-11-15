@@ -1,4 +1,4 @@
-## 🚀Быстрый старт
+### 🚀Быстрый старт
 **1. Cклонировать [репозиторий](https://github.com/kuriganovvv/FocusFlow) на свой компьютер.**
 ```bash
 git clone https://github.com/kuriganovvv/FocusFlow.git
@@ -18,7 +18,7 @@ gradle run --console=plain
 ./gradlew run --console=plain
 ```
 
-## Протокол разработки.
+### Протокол разработки.
 ```bash
 # 1. Обновляем master
 git checkout master
@@ -61,7 +61,11 @@ git commit -m "fix: решил проблему ввода неактуальн�
 git push origin название_ветки
 # 5. Отмечаем меня в PR.
 ```
-### Порядок офомрления PULL-REQUEST-a.
+### Порядок офомрления PR.
+
+> **Заметка:** 
+> PR(пулл-реквест)- отправка написанного кода на проверку.
+
 Исправления:
 ```md
 @kuriganovvv Проверmь пожалуйста исправления!
@@ -77,11 +81,11 @@ git push origin название_ветки
 - Можешь показать пример?
 ```
 
-## Ссылки 
+### Ссылки 
 [Доска](https://miro.com/app/board/uXjVJ6Hl4NQ=/?share_link_id=118020561153) Miro
 
 
-## **🚧 Планы на будущее**
+### **🚧 Планы на будущее**
 
 - [ ] Сохранение данных в базу данных
 - [ ] Интеграция с Google Calendar API
