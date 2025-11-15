@@ -1,5 +1,5 @@
 ## 🚀Быстрый старт
-**1. Cклонировать репозиторий на свой компьютер.**
+**1. Cклонировать [репозиторий](https://github.com/kuriganovvv/FocusFlow) на свой компьютер.**
 ```bash
 git clone https://github.com/kuriganovvv/FocusFlow.git
 cd FocusFlow
