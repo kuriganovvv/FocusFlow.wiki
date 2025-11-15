@@ -18,7 +18,7 @@ gradle run --console=plain
 ./gradlew run --console=plain
 ```
 
-## Протокол разработки проекта.
+## Протокол разработки.
 ```bash
 # 1. Обновляем master
 git checkout master
@@ -61,7 +61,7 @@ git commit -m "fix: решил проблему ввода неактуальн�
 git push origin название_ветки
 # 5. Отмечаем меня в PR.
 ```
-### Порядок офомрления PR.
+### Порядок офомрления PULL-REQUEST-a.
 Исправления:
 ```md
 @kuriganovvv Проверmь пожалуйста исправления!
