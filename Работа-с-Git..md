@@ -1,4 +1,4 @@
-Используйте GitHub Desktop, он удобнее и быстрее!!!
+Используйте [GitHub Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32), он удобнее и быстрее!!!
 ### Рабочий процесс
 Клонирование репозитория:
 ```bash
