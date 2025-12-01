@@ -1,4 +1,14 @@
-Используйте [GitHub Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32), он удобнее и быстрее!!!
+Используйте [GitHub Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32), он удобнее и быстрее и никаких команд!!!
+
+*1. В разделе issue выбираем создать ветку.*
+<img width="1133" height="661" alt="image" src="https://github.com/user-attachments/assets/b2a94708-1e98-4989-9af7-136728ed797a" />
+2.Выбираем ветку-источник и не забываем указать чтобы ветка открылась в GitHub Desktop.
+<img width="664" height="374" alt="image" src="https://github.com/user-attachments/assets/2ef4d420-abac-42d7-84a7-ddb83ee84081" />
+
+3. После загрузки нажимаем открыть в vscode, а после работы просто указываем имя коммита и описание.
+<img width="957" height="768" alt="image" src="https://github.com/user-attachments/assets/7c67a5f2-3431-42f9-a6cf-4fa5f733fc2d" />
+4. Также после коммита, программа сама предложит обновить удаленный репозиторий(push)и сделать пулл-реквест.
+
 ### Рабочий процесс
 Клонирование репозитория:
 ```bash
