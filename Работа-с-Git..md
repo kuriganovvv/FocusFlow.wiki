@@ -1,3 +1,4 @@
+### *GitHub Desktop*
 Используйте [GitHub Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32), он удобнее и быстрее и никаких команд!!!
 
 *1. В разделе issue выбираем создать ветку.*
